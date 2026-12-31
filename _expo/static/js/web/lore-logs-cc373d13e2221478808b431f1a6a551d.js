@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var t=r(d[0]),n=r(d[1]);function o(){const{view:o}=(0,t.useLocalSearchParams)();return(0,n.jsx)(t.Redirect,{href:'memories'===o?{pathname:'/(tabs)/lore',params:{view:'memories'}}:'/(tabs)/lore'})}},796,[818,6]);
